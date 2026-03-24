@@ -23,8 +23,8 @@ Tracked customer orders and spending
  * Loyal customers were identified based on order frequency
  * Certain products and suppliers consistently drive revenue
  * Some products require restocking, while others need better sales strategy
-7
 
+## Sample Query Result
 ![9bc4d651-7eab-44f8-a120-8713a3b89ee3](https://github.com/user-attachments/assets/15370c84-ad28-4197-96fc-57d45c5f3a74)
 
 
